@@ -4,3 +4,15 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .env
+
+# Lab 4 Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+backend.hcl
+crash.log
+
+# Terraform generated plans
+tfplan
+plan.txt
